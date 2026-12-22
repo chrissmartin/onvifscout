@@ -1,7 +1,7 @@
 # Changelog
 
-## 0.2.4 - 2025-04-14
+## 1.0.0 - 2026-12-22
 
-* fix: changelog generation (181bf44)
+* build(deps)!: upgrade dependencies and require Python 3.11 (#13) (07ae4eb)
 
 
