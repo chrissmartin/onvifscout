@@ -38,11 +38,13 @@ A comprehensive ONVIF device discovery and analysis tool that helps you find, au
 
 ## 📋 Requirements
 
-- Python 3.8 or higher
+- Python 3.11 or higher
 - Network access to ONVIF devices
 - Required packages:
   - colorama >= 0.4.6
-  - requests >= 2.32.3
+  - requests >= 2.34.2
+  - pillow >= 13.0.0
+  - urllib3 >= 2.8.1
 
 ## 🚀 Installation
 
