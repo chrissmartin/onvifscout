@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0", "wheel", "setuptools_scm[toml]>=6.2"]
+requires = ["setuptools>=84.2.1", "wheel>=0.48.0", "setuptools_scm>=10.3.4"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools_scm]
@@ -42,7 +42,7 @@ line-length = 88
 indent-width = 4
 
 # Target Python version
-target-version = "py38"
+target-version = "py311"
 
 # Exclude files and directories
 exclude = [
